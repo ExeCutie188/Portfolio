@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shokhrukh — Frontend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Shokhrukh, an aspiring Frontend Developer specializing in HTML, CSS, Bootstrap, TailwindCSS and JavaScript."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- CSS-Link -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Custom cursor-follow accent (decorative, respects reduced motion) -->
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a href="#top" class="navlogo">SH<span class="navlogo-dot">.</span></a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#stack">Stack</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="nav__cta">Let's talk →</a>
+
+      <button
+        class="nav__burger"
+        aria-label="Open menu"
+        aria-expanded="false"
+        id="burgerBtn"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#stack">Stack</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <main id="top">
+      <!-- ============ HERO ============ -->
+      <section class="hero">
+        <div class="hero__text">
+          <p class="eyebrow">// frontend developer, junior track</p>
+          <h1 class="hero__title">
+            Hi, I'm <span class="hero__name">Shokhrukh</span>.<br />
+            I build interfaces<br />
+            <span class="hero__title-accent">layer by layer.</span>
+          </h1>
+          <p class="hero__desc">
+            I'm a self-taught frontend developer, 1.5 years into learning my
+            craft. I turn designs into responsive, clean interfaces using HTML,
+            CSS, Bootstrap, Tailwind and JavaScript — and I'm looking for a
+            junior / internship role to grow alongside a real team.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">View my work</a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
+        </div>
+
+        <!-- Signature element: the interface "stack" being assembled -->
+        <div class="hero__stack" aria-hidden="true">
+          <div class="stack-plate stack-plate--js">
+            <span>JavaScript</span>
+          </div>
+          <div class="stack-plate stack-plate--tw">
+            <span>TailwindCSS</span>
+          </div>
+          <div class="stack-plate stack-plate--bs">
+            <span>Bootstrap</span>
+          </div>
+          <div class="stack-plate stack-plate--css">
+            <span>CSS3</span>
+          </div>
+          <div class="stack-plate stack-plate--html">
+            <span>HTML5</span>
+          </div>
+          <div class="stack-glow"></div>
+        </div>
+      </section>
+
+      <!-- ============ MARQUEE STRIP ============ -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Building for the web</span><span>•</span>
+          <span>Pixel-conscious</span><span>•</span>
+          <span>Responsive-first</span><span>•</span>
+          <span>Open to junior roles</span><span>•</span>
+          <span>Building for the web</span><span>•</span>
+          <span>Pixel-conscious</span><span>•</span>
+          <span>Responsive-first</span><span>•</span>
+          <span>Open to junior roles</span><span>•</span>
+        </div>
+      </div>
+
+      <!-- ============ STACK / SKILLS ============ -->
+      <section class="section" id="stack">
+        <div class="section__head">
+          <p class="eyebrow">// what I work with</p>
+          <h2 class="section__title">My stack</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <span class="skill-card__tag">markup</span>
+            <h3>HTML5</h3>
+            <p>
+              Semantic, accessible structure — the foundation every project
+              stands on.
+            </p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-card__tag">styling</span>
+            <h3>CSS3</h3>
+            <p>
+              Flexbox, Grid, animations, and responsive layouts from scratch.
+            </p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-card__tag">framework</span>
+            <h3>Bootstrap</h3>
+            <p>
+              Rapid, consistent UI building with a battle-tested component
+              library.
+            </p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-card__tag">framework</span>
+            <h3>TailwindCSS</h3>
+            <p>
+              Utility-first styling for fast iteration and full design control.
+            </p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-card__tag">logic</span>
+            <h3>JavaScript</h3>
+            <p>
+              DOM manipulation, events, and interactivity that makes a page feel
+              alive.
+            </p>
+          </div>
+          <div class="skill-card skill-card--muted">
+            <span class="skill-card__tag">currently learning</span>
+            <h3>Next steps</h3>
+            <p>
+              React, Git workflows, and API integration — leveling up one
+              project at a time.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section class="section" id="projects">
+        <div class="section__head">
+          <p class="eyebrow">// selected work</p>
+          <h2 class="section__title">Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- PROJECT 1 — replace image, title, description and links -->
+          <article class="project-card">
+            <div class="project-card__media">
+              <img
+                src="./images/organic food.png"
+                alt="Screenshot of Project One"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__body">
+              <h3>Organic Food</h3>
+              <p>This web made for organic food company.</p>
+              <div class="project-card__tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://nsh-organicfood.netlify.app/" target="_blank" rel="noopener">Live demo →</a>
+                <a href="https://github.com/ExeCutie188/Organic-food" target="_blank" rel="noopener">Code →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2 -->
+          <article class="project-card">
+            <div class="project-card__media">
+              <img
+                src="./images/robert garcia.png"
+                alt="Screenshot of Project Two"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__body">
+              <h3>Robert Garcia</h3>
+              <p>
+                Portfolio website for a freelance photographer.
+              </p>
+              <div class="project-card__tags">
+                <span>HTML</span><span>CSS</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://robert-garcia-bio.netlify.app/" target="_blank" rel="noopener">Live demo →</a>
+                <a href="https://github.com/ExeCutie188/Robert-Garcia" target="_blank" rel="noopener">Code →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3 -->
+          <article class="project-card">
+            <div class="project-card__media">
+              <img
+                src="./images/traveling.png"
+                alt="Screenshot of Project Three"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__body">
+              <h3>Traveling</h3>
+              <p>
+                A travel agency website with a responsive design and interactive
+                elements.
+              </p>
+              <div class="project-card__tags">
+                <span>HTML</span><span>CSS</span><span>SASS</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://nsh-travelline.netlify.app/" target="_blank" rel="noopener">Live demo →</a>
+                <a href="https://github.com/ExeCutie188/Travelline" target="_blank" rel="noopener">Code →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="section about" id="about">
+        <div class="about__grid">
+          <div class="about__text">
+            <p class="eyebrow">// about me</p>
+            <h2 class="section__title">A bit about my path</h2>
+            <p>
+              I've spent the last year and a half studying frontend development
+              — learning to turn static designs into interfaces people can
+              actually use. I like the moment a layout finally responds the way
+              it should on every screen size, and the small satisfaction of
+              clean, readable code.
+            </p>
+            <p>
+              I'm early in my career, but I show up consistently, I learn fast,
+              and I care about getting the details right. I'm looking for a
+              junior or internship position where I can keep growing next to
+              people who know more than I do.
+            </p>
+            <a href="#" class="btn btn--primary" target="_blank" rel="noopener"
+              >Download CV</a
+            >
+          </div>
+
+          <div class="about__terminal" aria-hidden="true">
+            <div class="terminal">
+              <div class="terminal__bar">
+                <span></span><span></span><span></span>
+              </div>
+              <pre
+                class="terminal__body"
+              ><code><span class="tk-key">const</span> <span class="tk-var">developer</span> = {
+  name: <span class="tk-str">"Shokhrukh"</span>,
+  role: <span class="tk-str">"Frontend Developer"</span>,
+  status: <span class="tk-str">"open to junior roles"</span>,
+  stack: [<span class="tk-str">"HTML"</span>, <span class="tk-str">"CSS"</span>,
+          <span class="tk-str">"Bootstrap"</span>, <span class="tk-str">"Tailwind"</span>,
+          <span class="tk-str">"JavaScript"</span>],
+  learning: <span class="tk-bool">true</span>,
+};</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section contact" id="contact">
+        <div class="contact__inner">
+          <p class="eyebrow">// get in touch</p>
+          <h2 class="contact__title">Let's build<br />something together.</h2>
+          <p class="contact__desc">
+            Open to junior and internship opportunities. Feel free to reach out
+            — I reply quickly.
+          </p>
+
+          <!-- Replace with your real email -->
+          <a href="mailto:your.email@example.com" class="contact__email"
+            >executegit188@gmail.com</a
+          >
+
+          <!-- Social links — replace href values with your real profiles -->
+          <div class="socials">
+            <a href="https://github.com/ExeCutie188" target="_blank" rel="noopener" class="social-link"
+              >GitHub</a
+            >
+            <a href="https://app.netlify.com/teams/executie188" target="_blank" rel="noopener" class="social-link"
+              >LinkedIn</a
+            >
+            <a href="https://web.telegram.org/k/" target="_blank" rel="noopener" class="social-link"
+              >Telegram</a
+            >
+            <a href="https://www.linkedin.com/in/executegit-02a896422/" target="_blank" rel="noopener" class="social-link"
+              >Linkedin</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Designed &amp; built by Shokhrukh — <span id="year"></span></p>
+    </footer>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
